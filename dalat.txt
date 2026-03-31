@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Du lịch Đà Lạt</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: url('https://picsum.photos/1200/500?random=1') no-repeat center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+header h1 {
+    font-size: 50px;
+}
+
+nav {
+    background: #2c3e50;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f1c40f;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: #f4f4f4;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 Đà Lạt</h1>
+    <p>Thành phố ngàn hoa</p>
+</header>
+
+<nav>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#amthuc">Ẩm thực</a>
+    <a href="#diadiem">Địa điểm</a>
+    <a href="#vanhoa">Văn hóa</a>
+</nav>
+
+<div class="container">
+
+<section id="gioithieu">
+    <h2>📖 Giới thiệu</h2>
+    <div class="card">
+        <p>
+            Đà Lạt là thành phố thuộc tỉnh Lâm Đồng, nổi tiếng với khí hậu mát mẻ quanh năm,
+            cảnh quan thơ mộng và kiến trúc Pháp cổ kính. Đây là điểm đến du lịch hàng đầu tại Việt Nam.
+        </p>
+    </div>
+</section>
+
+<section id="amthuc">
+    <h2>🍜 Ẩm thực</h2>
+
+    <div class="card">
+        <h3>Bánh tráng nướng</h3>
+        <img src="https://picsum.photos/400/200?food1">
+        <p>Món ăn vặt nổi tiếng được gọi là "pizza Việt Nam".</p>
+    </div>
+
+    <div class="card">
+        <h3>Lẩu gà lá é</h3>
+        <img src="https://picsum.photos/400/200?food2">
+        <p>Món lẩu đặc trưng với hương vị thơm ngon, đậm đà.</p>
+    </div>
+
+</section>
+
+<section id="diadiem">
+    <h2>📍 Địa điểm du lịch</h2>
+
+    <div class="card">
+        <h3>Hồ Xuân Hương</h3>
+        <img src="https://picsum.photos/400/200?lake">
+        <p>Biểu tượng của Đà Lạt, nằm ngay trung tâm thành phố.</p>
+    </div>
+
+    <div class="card">
+        <h3>Thung lũng Tình Yêu</h3>
+        <img src="https://picsum.photos/400/200?valley">
+        <p>Địa điểm lãng mạn dành cho các cặp đôi.</p>
+    </div>
+
+</section>
+
+<section id="vanhoa">
+    <h2>🎎 Văn hóa</h2>
+    <div class="card">
+        <p>
+            Đà Lạt nổi tiếng với lễ hội hoa, văn hóa cồng chiêng Tây Nguyên và phong cách sống chậm,
+            nhẹ nhàng của người dân địa phương.
+        </p>
+    </div>
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 - Du lịch Đà Lạt</p>
+</footer>
+
+</body>
+</html>
